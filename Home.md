@@ -1,4 +1,2 @@
-This is a test.
-"A tip poo."
-This is a repetition.
-He walk home.
+This is an test. A tip poo.
+This is is a repetition. He walk home.
