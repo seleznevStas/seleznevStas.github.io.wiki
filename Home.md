@@ -1,4 +1,4 @@
-**This is a test.**
-_A tippoo._
-This is is a repetition. `He walks home.`
-***
+This is a test.
+"A tip poo."
+This is a repetition.
+He walk home.
